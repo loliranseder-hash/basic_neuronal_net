@@ -1,0 +1,19 @@
+# Virtuelle Umgebung
+.venv/
+
+# Python-Cache
+__pycache__/
+*.py[cod]
+
+# Daten & trainierte Modelle (nicht ins Repo)
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+results/*
+!results/.gitkeep
+
+# Jupyter / OS / Editor
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
